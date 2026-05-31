@@ -1,0 +1,10 @@
+{
+  "revoked": [
+    {
+      "name": "example-revoked-skill",
+      "version": "0.1.0",
+      "reason": "Sample entry — demonstrates revocations.json schema. Replace or remove.",
+      "revokedAt": "2026-01-01"
+    }
+  ]
+}

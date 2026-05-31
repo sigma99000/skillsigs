@@ -1,0 +1,74 @@
+{
+  "maintainers": ["gitlawb", "openclaude-team"],
+  "trustLevels": {
+    "official": {
+      "requiresMaintainerApproval": true,
+      "allowedAuthors": ["gitlawb", "openclaude-team"],
+      "maxRequiredTools": 8
+    },
+    "verified": {
+      "requiresMaintainerApproval": false,
+      "allowedAuthors": "*",
+      "maxRequiredTools": 6
+    },
+    "community": {
+      "requiresMaintainerApproval": false,
+      "allowedAuthors": "*",
+      "maxRequiredTools": 5
+    },
+    "experimental": {
+      "requiresMaintainerApproval": false,
+      "allowedAuthors": "*",
+      "maxRequiredTools": 4
+    }
+  },
+  "allowedTools": [
+    "git",
+    "gh",
+    "glab",
+    "rg",
+    "fd",
+    "jq",
+    "bun",
+    "node",
+    "npm",
+    "yarn",
+    "pnpm",
+    "python",
+    "pip",
+    "uv",
+    "pytest",
+    "vitest",
+    "jest",
+    "make",
+    "docker",
+    "kubectl",
+    "psql",
+    "mysql",
+    "sqlite3",
+    "mongosh",
+    "redis-cli",
+    "curl",
+    "ssh",
+    "codeql",
+    "semgrep",
+    "shellcheck",
+    "prettier",
+    "eslint",
+    "ruff",
+    "mypy",
+    "openclaude"
+  ],
+  "bannedTools": [
+    "rm",
+    "sudo",
+    "nc",
+    "ncat",
+    "wget",
+    "bash",
+    "sh",
+    "zsh",
+    "eval",
+    "telnet"
+  ]
+}

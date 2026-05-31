@@ -1,0 +1,12 @@
+[
+  "review",
+  "ci",
+  "debug",
+  "security",
+  "testing",
+  "database",
+  "frontend",
+  "git",
+  "codeql",
+  "provider"
+]

@@ -1,0 +1,28 @@
+{
+  "name": "gitlawb-skill-hub",
+  "version": "0.1.0",
+  "description": "Curated registry of reusable agent skills for the openclaude CLI",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "scripts": {
+    "build": "bun run src/build.ts",
+    "validate": "bun run src/build.ts --validate-only",
+    "check": "bun run src/build.ts --validate-only && bun test",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit",
+    "keygen": "bun run src/keygen.ts",
+    "sign": "bun run src/sign.ts",
+    "verify": "bun run src/verify.ts"
+  },
+  "dependencies": {
+    "yaml": "^2.6.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.1.14",
+    "typescript": "^5.7.2"
+  }
+}
